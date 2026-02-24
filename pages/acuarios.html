@@ -1,0 +1,599 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mi Acuario</title>
+    <link rel="stylesheet" href="../css/styles.css" />
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=BBH+Bartle&family=Jost:ital,wght@0,100..900;1,100..900&family=Share+Tech&display=swap");
+    </style>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+    />
+  </head>
+
+  <body class="container-xxl">
+    <header>
+      <div class="logo row justify-content-center">
+        <div
+          class="logo__imagen col-2 col-sm-1 d-flex justify-content-center align-items-center"
+        >
+          <a href="../index.html">
+            <img src="../recursos/img/logo.png" alt="" />
+          </a>
+        </div>
+
+        <div
+          class="col-12 col-sm-5 d-flex justify-content-center justify-content-sm-start align-items-center"
+        >
+          <h1>Mi acuario</h1>
+        </div>
+      </div>
+
+      <nav class="navbar navbar-expand-sm">
+        <div class="container-sm">
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div
+            class="collapse navbar-collapse justify-content-center"
+            id="navbarNav"
+          >
+            <ul class="navbar-nav">
+              <li class="nav-item">
+                <a class="nav-link menuFont" href="../index.html">Inicio</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link menuFont" href="./peces.html">Peces</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active menuFont" href="">
+                  <strong>Acuarios</strong>
+                </a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link menuFont" href="./filtros.html">Filtros</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link menuFont" href="./sobreNosotros.html">
+                  Sobre nosotros
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <ul class="indice">
+        <li><a href="#acCompletos">Acuarios completos</a></li>
+        <li><a href="#acPlantados">Acuarios plantados</a></li>
+        <li><a href="#acVacios">Vacíos</a></li>
+        <li><a href="#infoRelevante">Información relevante</a></li>
+      </ul>
+
+      <section>
+        <div class="contenido">
+          <div id="acCompletos">
+            <h2>Acuarios completos</h2>
+            <div class="gridProductos">
+              <article class="producto">
+                <input type="checkbox" class="producto__check" />
+                <div class="producto__tarjeta">
+                  <div class="producto__frente">
+                    <div class="producto__imagen">
+                      <img
+                        class="producto__imagen--foto"
+                        src="../recursos/img/pack-pecera-curva-ta-21l-completa-e-iluminación.png"
+                        alt="Pack Pecera 21 litros completa"
+                      />
+                    </div>
+                    <p class="producto__titulo">Pack Pecera 21 litros completa</p>
+                    <p class="producto__precio">$2499.99</p>
+                    <button class="producto__boton">Carrito</button>
+                  </div>
+                  <div class="producto__atras">
+                    <h4>Pack Pecera 21 litros completa</h4>
+                    <p>Pecera curva con iluminación LED incluida, filtro interno y sustrato. Ideal para iniciantes.</p>
+                  </div>
+                </div>
+              </article>
+
+              <article class="producto">
+                <input type="checkbox" class="producto__check" />
+                <div class="producto__tarjeta">
+                  <div class="producto__frente">
+                    <div class="producto__imagen">
+                      <img
+                        class="producto__imagen--foto"
+                        src="../recursos/img/pack-pecera-ps-15-litros-completa-para-betta.png"
+                        alt="Pack Pecera 15 litros completa"
+                      />
+                    </div>
+                    <p class="producto__titulo">Pack Pecera 15 litros completa</p>
+                    <p class="producto__precio">$2120.99</p>
+                    <button class="producto__boton">Carrito</button>
+                  </div>
+                  <div class="producto__atras">
+                    <h4>Pack Pecera 15 litros completa</h4>
+                    <p>Pack especial para peces Betta. Incluye filtro, calentador y decoración.</p>
+                  </div>
+                </div>
+              </article>
+
+              <article class="producto">
+                <input type="checkbox" class="producto__check" />
+                <div class="producto__tarjeta">
+                  <div class="producto__frente">
+                    <div class="producto__imagen">
+                      <img
+                        class="producto__imagen--foto"
+                        src="../recursos/img/pecera-completa-cubo-42l-tropical-simple-.png"
+                        alt="Pack Pecera 42 litros completa"
+                      />
+                    </div>
+                    <p class="producto__titulo">Pack Pecera 42 litros completa</p>
+                    <p class="producto__precio">$3310.00</p>
+                    <button class="producto__boton">Carrito</button>
+                  </div>
+                  <div class="producto__atras">
+                    <h4>Pack Pecera 42 litros completa</h4>
+                    <p>Acuario de forma cubo tropical con filtro externo, iluminación y plantas artificiales.</p>
+                  </div>
+                </div>
+              </article>
+
+              <article class="producto">
+                <input type="checkbox" class="producto__check" />
+                <div class="producto__tarjeta">
+                  <div class="producto__frente">
+                    <div class="producto__imagen">
+                      <img
+                        class="producto__imagen--foto"
+                        src="../recursos/img/pack-pecera-sf-96l-completa-simple.png"
+                        alt="Pack Pecera 96 litros completa"
+                      />
+                    </div>
+                    <p class="producto__titulo">Pack Pecera 96 litros completa</p>
+                    <p class="producto__precio">$5210.00</p>
+                    <button class="producto__boton">Carrito</button>
+                  </div>
+                  <div class="producto__atras">
+                    <h4>Pack Pecera 96 litros completa</h4>
+                    <p>Acuario grande con filtro eficiente, iluminación LED y sustrato premium incluido.</p>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div id="acPlantados">
+            <h2>Acuarios plantados</h2>
+            <div class="gridProductos">
+              <article class="producto">
+                <input type="checkbox" class="producto__check" />
+                <div class="producto__tarjeta">
+                  <div class="producto__frente">
+                    <div class="producto__imagen">
+                      <img
+                        class="producto__imagen--foto"
+                        src="../recursos/img/plantado-150l.png"
+                        alt="Pack acuario plantado 150 litros"
+                      />
+                    </div>
+                    <p class="producto__titulo">Pack acuario plantado 150 litros</p>
+                    <p class="producto__precio">$12290.99</p>
+                    <button class="producto__boton">Carrito</button>
+                  </div>
+                  <div class="producto__atras">
+                    <h4>Pack acuario plantado 150 litros</h4>
+                    <p>Sistema plantado low tech con sustrato nutritivo, plantas variadas y filtro externo.</p>
+                  </div>
+                </div>
+              </article>
+
+              <article class="producto">
+                <input type="checkbox" class="producto__check" />
+                <div class="producto__tarjeta">
+                  <div class="producto__frente">
+                    <div class="producto__imagen">
+                      <img
+                        class="producto__imagen--foto"
+                        src="../recursos/img/plantado-200L.png"
+                        alt="Pack acuario plantado 200 litros"
+                      />
+                    </div>
+                    <p class="producto__titulo">Pack acuario plantado 200 litros</p>
+                    <p class="producto__precio">$15120.99</p>
+                    <button class="producto__boton">Carrito</button>
+                  </div>
+                  <div class="producto__atras">
+                    <h4>Pack acuario plantado 200 litros</h4>
+                    <p>Acuario plantado con iluminación LED especializada, sustrato completo y CO₂ opcional.</p>
+                  </div>
+                </div>
+              </article>
+
+              <article class="producto">
+                <input type="checkbox" class="producto__check" />
+                <div class="producto__tarjeta">
+                  <div class="producto__frente">
+                    <div class="producto__imagen">
+                      <img
+                        class="producto__imagen--foto"
+                        src="../recursos/img/plantado-300L.png"
+                        alt="Pack acuario plantado 300 litros"
+                      />
+                    </div>
+                    <p class="producto__titulo">Pack acuario plantado 300 litros</p>
+                    <p class="producto__precio">$18100.00</p>
+                    <button class="producto__boton">Carrito</button>
+                  </div>
+                  <div class="producto__atras">
+                    <h4>Pack acuario plantado 300 litros</h4>
+                    <p>Acuario profesional plantado con sistema de filtración avanzado y dosificador de nutrientes.</p>
+                  </div>
+                </div>
+              </article>
+
+              <article class="producto">
+                <input type="checkbox" class="producto__check" />
+                <div class="producto__tarjeta">
+                  <div class="producto__frente">
+                    <div class="producto__imagen">
+                      <img
+                        class="producto__imagen--foto"
+                        src="../recursos/img/plantado-400l.png"
+                        alt="Pack acuario plantado 400 litros"
+                      />
+                    </div>
+                    <p class="producto__titulo">Pack acuario plantado 400 litros</p>
+                    <p class="producto__precio">$23149.99</p>
+                    <button class="producto__boton">Carrito</button>
+                  </div>
+                  <div class="producto__atras">
+                    <h4>Pack acuario plantado 400 litros</h4>
+                    <p>Sistema plantado high tech de gran escala con CO₂ presurizado e iluminación profesional.</p>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+          
+          <div id="acVacios">
+            <h2>Vacíos</h2>
+            <div class="gridProductos">
+              <article class="producto">
+                <input type="checkbox" class="producto__check" />
+                <div class="producto__tarjeta">
+                  <div class="producto__frente">
+                    <div class="producto__imagen">
+                      <img
+                        class="producto__imagen--foto"
+                        src="../recursos/img/pecera-sv-vacía-de-24-litros.jpg"
+                        alt="Pecera vacía 24 litros"
+                      />
+                    </div>
+                    <p class="producto__titulo">Pecera vacía 24 litros</p>
+                    <p class="producto__precio">$1590.99</p>
+                    <button class="producto__boton">Carrito</button>
+                  </div>
+                  <div class="producto__atras">
+                    <h4>Pecera vacía 24 litros</h4>
+                    <p>Pecera de vidrio resistente sin equipamiento. Personaliza tu acuario a tu gusto.</p>
+                  </div>
+                </div>
+              </article>
+
+              <article class="producto">
+                <input type="checkbox" class="producto__check" />
+                <div class="producto__tarjeta">
+                  <div class="producto__frente">
+                    <div class="producto__imagen">
+                      <img
+                        class="producto__imagen--foto"
+                        src="../recursos/img/pecera-sv-vacía-de-96-litros.jpg"
+                        alt="Pecera vacía 96 litros"
+                      />
+                    </div>
+                    <p class="producto__titulo">Pecera vacía 96 litros</p>
+                    <p class="producto__precio">$2120.99</p>
+                    <button class="producto__boton">Carrito</button>
+                  </div>
+                  <div class="producto__atras">
+                    <h4>Pecera vacía 96 litros</h4>
+                    <p>Acuario rectangular de vidrio de alta calidad. Ideal para armar tu propio sistema.</p>
+                  </div>
+                </div>
+              </article>
+
+              <article class="producto">
+                <input type="checkbox" class="producto__check" />
+                <div class="producto__tarjeta">
+                  <div class="producto__frente">
+                    <div class="producto__imagen">
+                      <img
+                        class="producto__imagen--foto"
+                        src="../recursos/img/pecera-sv-vacía-de-120-litros.jpg"
+                        alt="Pecera vacía 120 litros"
+                      />
+                    </div>
+                    <p class="producto__titulo">Pecera vacía 120 litros</p>
+                    <p class="producto__precio">$2500.00</p>
+                    <button class="producto__boton">Carrito</button>
+                  </div>
+                  <div class="producto__atras">
+                    <h4>Pecera vacía 120 litros</h4>
+                    <p>Tanque de vidrio premium con dimensiones óptimas para diferentes tipos de sistemas.</p>
+                  </div>
+                </div>
+              </article>
+
+              <article class="producto">
+                <input type="checkbox" class="producto__check" />
+                <div class="producto__tarjeta">
+                  <div class="producto__frente">
+                    <div class="producto__imagen">
+                      <img
+                        class="producto__imagen--foto"
+                        src="../recursos/img/pecera-sv-vacía-de-150-litros.jpg"
+                        alt="Pecera vacía 150 litros"
+                      />
+                    </div>
+                    <p class="producto__titulo">Pecera vacía 150 litros</p>
+                    <p class="producto__precio">$690.99</p>
+                    <button class="producto__boton">Carrito</button>
+                  </div>
+                  <div class="producto__atras">
+                    <h4>Pecera vacía 150 litros</h4>
+                    <p>Acuario grande de vidrio templado. Perfecto para proyectos acuarísticos ambiciosos.</p>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="infoRelevante">
+        <h2>Información Relevante</h2>
+        <div class="accordion" id="accordionExample">
+          <!-- ACORDEON 1 -->
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#collapseOne"
+                aria-expanded="false"
+                aria-controls="collapseOne"
+              >
+                Acuarios completos
+              </button>
+            </h2>
+
+            <div
+              id="collapseOne"
+              class="accordion-collapse collapse"
+              data-bs-parent="#accordionExample"
+            >
+              <div class="accordion-body">
+                <div class="text_info">
+                  <p class="textParrafo">
+                    Un acuario completo es aquel que incluye todos los elementos
+                    básicos para mantener peces de forma saludable. Es la opción
+                    más elegida para quienes se inician en la acuariofilia.
+                  </p>
+                </div>
+                <div class="text_info">
+                  <h3>Acuario</h3>
+                  <p class="textParrafo">
+                    Es el recipiente de vidrio o acrílico que contiene el agua,
+                    los peces y la decoración. Los tamaños más comunes van desde
+                    40 a 110 litros. A mayor volumen, más estabilidad en los
+                    parámetros del agua.
+                  </p>
+                </div>
+                <div class="text_info">
+                  <h3>Filtro</h3>
+                  <p class="textParrafo">
+                    El filtro es el corazón del acuario. Su función es:
+                  </p>
+                  <ul class="textParrafo">
+                    <li>Eliminar residuos</li>
+                    <li>Mantener el agua clara</li>
+                    <li>Alojar bacterias beneficiosas</li>
+                  </ul>
+                </div>
+                <div class="text_info">
+                  <p class="textParrafo">Tipos más comunes:</p>
+                  <ul class="textParrafo">
+                    <li>Filtro interno: sencillo y económico</li>
+                    <li>
+                      Filtro externo (canister): más eficiente y recomendado
+                      para acuarios medianos y grandes
+                    </li>
+                  </ul>
+                </div>
+                <div class="text_info">
+                  <h3>Material filtrante</h3>
+                  <p class="textParrafo">
+                    Dentro del filtro se colocan distintos materiales:
+                  </p>
+                  <ul class="textParrafo">
+                    <li>Filtración mecánica: esponjas o perlón</li>
+                    <li>
+                      Filtración biológica: canutillos cerámicos, matrix,
+                      biobolas
+                    </li>
+                    <li>Filtración química (opcional): carbón activado</li>
+                  </ul>
+                </div>
+                <div class="text_info">
+                  <h3>Sustrato</h3>
+                  <p class="textParrafo">
+                    En acuarios solo con peces suele utilizarse:
+                  </p>
+                  <ul class="textParrafo">
+                    <li>Grava</li>
+                    <li>Arena</li>
+                    <li>Canto rodado</li>
+                  </ul>
+                </div>
+                <div class="text_info">
+                  <p class="textParrafo">
+                    Su función es principalmente estética y no aporta
+                    nutrientes. Este tipo de acuario no requiere iluminación
+                    especial ni abonado, solo mantenimiento regular y cambios de
+                    agua.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- ACORDEON 2 -->
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#collapseTwo"
+                aria-expanded="false"
+                aria-controls="collapseTwo"
+              >
+                Acuarios plantados (low tech)
+              </button>
+            </h2>
+
+            <div
+              id="collapseTwo"
+              class="accordion-collapse collapse"
+              data-bs-parent="#accordionExample"
+            >
+              <div class="accordion-body">
+                <div class="text_info">
+                  <p class="textParrafo">
+                    Un acuario plantado low tech combina peces y plantas
+                    naturales sin sistemas complejos como CO₂ presurizado. Es
+                    ideal para quienes quieren un acuario natural y fácil de
+                    mantener.
+                  </p>
+                </div>
+                <div class="text_info">
+                  <h3>Acuario</h3>
+                  <p class="textParrafo">
+                    Similar al acuario completo, aunque se recomienda un volumen
+                    medio o grande para facilitar el equilibrio del sistema.
+                  </p>
+                </div>
+                <div class="text_info">
+                  <h3>Filtro</h3>
+                  <p class="textParrafo">Preferentemente:</p>
+                  <ul class="textParrafo">
+                    <li>Filtro externo (canister)</li>
+                    <li>Buen caudal sin generar corrientes fuertes</li>
+                  </ul>
+                </div>
+                <div class="text_info">
+                  <h3>Material filtrante</h3>
+                  <p class="textParrafo">
+                    Muy importante en acuarios plantados. Las bacterias ayudan a
+                    procesar nutrientes que luego aprovechan las plantas.
+                  </p>
+                  <ul class="textParrafo">
+                    <li>Esponja (mecánica)</li>
+                    <li>Material biológico de calidad</li>
+                  </ul>
+                </div>
+                <div class="text_info">
+                  <h3>Sustrato nutritivo</h3>
+                  <p class="textParrafo">Opciones:</p>
+                  <ul class="textParrafo">
+                    <li>Sustrato nutritivo comercial</li>
+                    <li>Sustrato inerte + cápsulas nutritivas</li>
+                  </ul>
+                </div>
+                <div class="text_info">
+                  <h3>Iluminación</h3>
+                  <ul class="textParrafo">
+                    <li>Iluminación media</li>
+                    <li>Fotoperíodo de 6 a 8 horas</li>
+                  </ul>
+                  <p class="textParrafo">
+                    Una luz excesiva puede generar algas si no se acompaña con
+                    buen equilibrio.
+                  </p>
+                </div>
+                <div class="text_info">
+                  <h3>Plantas básicas para low tech</h3>
+                  <ul class="textParrafo">
+                    <li>Anubias</li>
+                    <li>Helecho de Java</li>
+                    <li>Bacopa caroliniana</li>
+                    <li>Vallisneria</li>
+                    <li>Sagittaria subulata</li>
+                    <li>Cryptocoryne</li>
+                    <li>Elodea</li>
+                    <li>Marsilea</li>
+                  </ul>
+                </div>
+                <div class="text_info">
+                  <p class="textParrafo">Estas plantas ayudan a:</p>
+                  <ul class="textParrafo">
+                    <li>Consumir nutrientes</li>
+                    <li>Oxigenar el agua</li>
+                    <li>Reducir algas</li>
+                  </ul>
+                </div>
+                <div class="text_info">
+                  <h3>Abonado básico (low tech)</h3>
+                  <p class="textParrafo">
+                    El abonado debe ser moderado y generalmente incluye:
+                  </p>
+                  <ul class="textParrafo">
+                    <li>Potasio (K)</li>
+                    <li>Nitrógeno (NO₃) y fósforo (PO₄) en bajas dosis</li>
+                    <li>Micronutrientes (hierro y trazas)</li>
+                  </ul>
+                </div>
+                <div class="text_info">
+                  <p class="textParrafo">
+                    En muchos casos, los nutrientes generados por los peces son
+                    suficientes y solo se complementa con abonado líquido
+                    semanal en dosis bajas.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="piePagina">
+      <a href="https://www.instagram.com/" target="_blank">
+        <img src="../recursos/img/instagram-50.png" alt="" />
+      </a>
+      <a href="https://www.youtube.com/" target="_blank">
+        <img src="../recursos/img/youtube-50.png" alt="" />
+      </a>
+      <a href="https://x.com/" target="_blank">
+        <img src="../recursos/img/x-50.png" alt="" />
+      </a>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

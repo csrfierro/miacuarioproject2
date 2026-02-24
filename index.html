@@ -1,0 +1,489 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mi Acuario</title>
+    <link rel="stylesheet" href="./css/styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+    />
+  </head>
+
+  <body class="container-xxl">
+    <header>
+      <div class="logo row justify-content-center">
+        <div
+          class="logo__imagen col-2 col-sm-1 d-flex justify-content-center align-items-center"
+        >
+          <a href="./index.html"
+            ><img src="./recursos/img/logo.png" alt=""
+          /></a>
+        </div>
+        <div
+          class="col-12 col-sm-5 d-flex justify-content-center justify-content-sm-start align-items-center"
+        >
+          <h1>Mi acuario</h1>
+        </div>
+      </div>
+
+      <nav class="navbar navbar-expand-sm navMenu">
+        <div class="container-sm">
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav"
+            aria-controls="navbarNav"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div
+            class="collapse navbar-collapse justify-content-center"
+            id="navbarNav"
+          >
+            <ul class="navbar-nav">
+              <li class="nav-item">
+                <a class="nav-link active menuFont" href="./index.html"
+                  ><strong>Inicio</strong></a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link menuFont" href="./pages/peces.html">Peces</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link menuFont" href="./pages/acuarios.html"
+                  >Acuarios</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link menuFont" href="./pages/filtros.html"
+                  >Filtros</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link menuFont" href="./pages/sobreNosotros.html"
+                  >Sobre nosotros</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section>
+        <div class="contenido">
+          <div>
+            <h2>Novedades</h2>
+            <div class="gridProductos">
+              <article class="producto">
+                <input type="checkbox" class="producto__check" />
+                <div class="producto__tarjeta">
+                  <div class="producto__frente">
+                    <div class="producto__imagen">
+                      <img
+                        class="producto__imagen--foto"
+                        src="./recursos/img/apistograma-borellii.png"
+                        alt="Apistograma Borellii - PAREJA"
+                      />
+                    </div>
+                    <p class="producto__titulo">Apistograma Borellii - PAREJA</p>
+                    <p class="producto__precio">$290.99</p>
+                    <button class="producto__boton">Carrito</button>
+                  </div>
+                  <div class="producto__atras">
+                    <h4>Apistograma Borellii - PAREJA</h4>
+                    <p>Pez pequeño y colorido, ideal para acuarios plantados. Muy territorial pero pacífico con otros peces.</p>
+                  </div>
+                </div>
+              </article>
+
+              <article class="producto">
+                <input type="checkbox" class="producto__check" />
+                <div class="producto__tarjeta">
+                  <div class="producto__frente">
+                    <div class="producto__imagen">
+                      <img
+                        class="producto__imagen--foto"
+                        src="./recursos/img/chihiros-b30-shade.png"
+                        alt="Chihiros B30 Shade con espejo"
+                      />
+                    </div>
+                    <p class="producto__titulo">Chihiros B30 Shade con espejo</p>
+                    <p class="producto__precio">$120.99</p>
+                    <button class="producto__boton">Carrito</button>
+                  </div>
+                  <div class="producto__atras">
+                    <h4>Chihiros B30 Shade con espejo</h4>
+                    <p>Iluminación LED de alta calidad para acuarios. Espectro completo ideal para plantas acuáticas.</p>
+                  </div>
+                </div>
+              </article>
+
+              <article class="producto">
+                <input type="checkbox" class="producto__check" />
+                <div class="producto__tarjeta">
+                  <div class="producto__frente">
+                    <div class="producto__imagen">
+                      <img
+                        class="producto__imagen--foto"
+                        src="./recursos/img/caridina-japonica-xl.png"
+                        alt="Caridina Japonica XL Come Algas"
+                      />
+                    </div>
+                    <p class="producto__titulo">Caridina Japonica XL Come Algas</p>
+                    <p class="producto__precio">$310.00</p>
+                    <button class="producto__boton">Carrito</button>
+                  </div>
+                  <div class="producto__atras">
+                    <h4>Caridina Japonica XL Come Algas</h4>
+                    <p>Camarón limpiador expertamente seleccionado. Excelente para mantener el acuario libre de algas.</p>
+                  </div>
+                </div>
+              </article>
+
+              <article class="producto">
+                <input type="checkbox" class="producto__check" />
+                <div class="producto__tarjeta">
+                  <div class="producto__frente">
+                    <div class="producto__imagen">
+                      <img
+                        class="producto__imagen--foto"
+                        src="./recursos/img/caridina-pinocho-m.png"
+                        alt="Caridina Pinocho M Come Algas"
+                      />
+                    </div>
+                    <p class="producto__titulo">Caridina Pinocho M Come Algas</p>
+                    <p class="producto__precio">$210.00</p>
+                    <button class="producto__boton">Carrito</button>
+                  </div>
+                  <div class="producto__atras">
+                    <h4>Caridina Pinocho M Come Algas</h4>
+                    <p>Camarón único con forma característica de nariz. Perfecto para acuarios plantados y comunitarios.</p>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div>
+            <h2>Ofertas</h2>
+            <div class="gridProductos">
+              <article class="producto">
+                <input type="checkbox" class="producto__check" />
+                <div class="producto__tarjeta">
+                  <div class="producto__frente">
+                    <div class="producto__imagen">
+                      <img
+                        class="producto__imagen--foto"
+                        src="./recursos/img/Puntius-titteya-ladies.png"
+                        alt="Puntius titteya ladies"
+                      />
+                    </div>
+                    <p class="producto__titulo">Puntius titteya ladies</p>
+                    <p class="producto__precio">$290.99</p>
+                    <button class="producto__boton">Carrito</button>
+                  </div>
+                  <div class="producto__atras">
+                    <h4>Puntius titteya ladies</h4>
+                    <p>Pez pequeño y activo con colores brillantes. Se mantiene mejor en grupos en acuarios de mediano tamaño.</p>
+                  </div>
+                </div>
+              </article>
+
+              <article class="producto">
+                <input type="checkbox" class="producto__check" />
+                <div class="producto__tarjeta">
+                  <div class="producto__frente">
+                    <div class="producto__imagen">
+                      <img
+                        class="producto__imagen--foto"
+                        src="./recursos/img/pez-platy-nascapers-online.png"
+                        alt="Xiphophorus maculatus (Platy)"
+                      />
+                    </div>
+                    <p class="producto__titulo">
+                      Xiphophorus maculatus (Platy)
+                    </p>
+                    <p class="producto__precio">$120.99</p>
+                    <button class="producto__boton">Carrito</button>
+                  </div>
+                  <div class="producto__atras">
+                    <h4>Xiphophorus maculatus (Platy)</h4>
+                    <p>Pez robusto y colorido, fácil de cuidar. Ideal para principiantes en acuarios comunitarios.</p>
+                  </div>
+                </div>
+              </article>
+
+              <article class="producto">
+                <input type="checkbox" class="producto__check" />
+                <div class="producto__tarjeta">
+                  <div class="producto__frente">
+                    <div class="producto__imagen">
+                      <img
+                        class="producto__imagen--foto"
+                        src="./recursos/img/filtro-tidal-110-seachem.png"
+                        alt="Filtro Tidal 110"
+                      />
+                    </div>
+                    <p class="producto__titulo">Filtro Tidal 110</p>
+                    <p class="producto__precio">$5200.00</p>
+                    <button class="producto__boton">Carrito</button>
+                  </div>
+                  <div class="producto__atras">
+                    <h4>Filtro Tidal 110</h4>
+                    <p>Filtro de flujo superior de alto rendimiento. Excelente para acuarios plantados de agua dulce.</p>
+                  </div>
+                </div>
+              </article>
+
+              <article class="producto">
+                <input type="checkbox" class="producto__check" />
+                <div class="producto__tarjeta">
+                  <div class="producto__frente">
+                    <div class="producto__imagen">
+                      <img
+                        class="producto__imagen--foto"
+                        src="./recursos/img/neon-tetra-fish.png"
+                        alt="Neon Tetra (Paracheirodon innesi)"
+                      />
+                    </div>
+                    <p class="producto__titulo">
+                      Neon Tetra (Paracheirodon innesi)
+                    </p>
+                    <p class="producto__precio">$149.99</p>
+                    <button class="producto__boton">Carrito</button>
+                  </div>
+                  <div class="producto__atras">
+                    <h4>Neon Tetra (Paracheirodon innesi)</h4>
+                    <p>Pez pequeño con franjas de neón vibrante. Debe mantenerse en cardúmenes para mejor bienestar.</p>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div>
+            <h2>Destacados</h2>
+            <div class="gridProductos">
+              <article class="producto">
+                <input type="checkbox" class="producto__check" />
+                <div class="producto__tarjeta">
+                  <div class="producto__frente">
+                    <div class="producto__imagen">
+                      <img
+                        class="producto__imagen--foto"
+                        src="./recursos/img/caracol-bicolor-rabbit.png"
+                        alt="Caracol Bicolor Rabbit Snail"
+                      />
+                    </div>
+                    <p class="producto__titulo">Caracol Bicolor Rabbit Snail</p>
+                    <p class="producto__precio">$290.99</p>
+                    <button class="producto__boton">Carrito</button>
+                  </div>
+                  <div class="producto__atras">
+                    <h4>Caracol Bicolor Rabbit Snail</h4>
+                    <p>Caracol ornamental hermoso de colores contrastantes. Perfectamente seguro para plantas vivas.</p>
+                  </div>
+                </div>
+              </article>
+
+              <article class="producto">
+                <input type="checkbox" class="producto__check" />
+                <div class="producto__tarjeta">
+                  <div class="producto__frente">
+                    <div class="producto__imagen">
+                      <img
+                        class="producto__imagen--foto"
+                        src="./recursos/img/disco-leopard-premium.png"
+                        alt="Pez Disco Leopard Premium 7 cm"
+                      />
+                    </div>
+                    <p class="producto__titulo">Pez Disco Leopard Premium 7 cm</p>
+                    <p class="producto__precio">$120.99</p>
+                    <button class="producto__boton">Carrito</button>
+                  </div>
+                  <div class="producto__atras">
+                    <h4>Pez Disco Leopard Premium 7 cm</h4>
+                    <p>Pez de agua cálida muy colorido. Requiere acuarios amplios y aguas bien mantenidas.</p>
+                  </div>
+                </div>
+              </article>
+
+              <article class="producto">
+                <input type="checkbox" class="producto__check" />
+                <div class="producto__tarjeta">
+                  <div class="producto__frente">
+                    <div class="producto__imagen">
+                      <img
+                        class="producto__imagen--foto"
+                        src="./recursos/img/fluval-307.png"
+                        alt="Fluval Filtro 307"
+                      />
+                    </div>
+                    <p class="producto__titulo">Fluval Filtro 307</p>
+                    <p class="producto__precio">$12500.00</p>
+                    <button class="producto__boton">Carrito</button>
+                  </div>
+                  <div class="producto__atras">
+                    <h4>Fluval Filtro 307</h4>
+                    <p>Filtro canister de potencia extrema con capacidad de media a gran. Excelente flujo y versatilidad.</p>
+                  </div>
+                </div>
+              </article>
+
+              <article class="producto">
+                <input type="checkbox" class="producto__check" />
+                <div class="producto__tarjeta">
+                  <div class="producto__frente">
+                    <div class="producto__imagen">
+                      <img
+                        class="producto__imagen--foto"
+                        src="./recursos/img/aulonocara-dragon.png"
+                        alt="Aulonocara Dragón Sangre"
+                      />
+                    </div>
+                    <p class="producto__titulo">
+                      Aulonocara Dragón Sangre - Aulonocara sp
+                    </p>
+                    <p class="producto__precio">$690.99</p>
+                    <button class="producto__boton">Carrito</button>
+                  </div>
+                  <div class="producto__atras">
+                    <h4>Aulonocara Dragón Sangre - Aulonocara sp</h4>
+                    <p>Cíclido africano espectacular con colores rojo sangre vibrantes. Pez depredador con carácter.</p>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+
+        <div class="text_info">
+          <h2>Nuestra historia</h2>
+          <p class="textParrafo">
+            Nuestra historia comienza con una pasión simple: el interés por el
+            mundo de la acuariofilia y el deseo de crear acuarios saludables,
+            equilibrados y visualmente atractivos. Como muchos aficionados,
+            empezamos aprendiendo mediante la práctica, investigando sobre el
+            cuidado de peces, plantas acuáticas y el mantenimiento adecuado del
+            acuario. Con el tiempo, esa experiencia fue creciendo y se
+            transformó en la idea de desarrollar una tienda online de
+            acuariofilia, pensada para reunir en un solo lugar productos
+            confiables, información clara y recursos útiles tanto para
+            principiantes como para aficionados con experiencia. A lo largo del
+            camino fuimos probando distintos filtros para acuarios, sistemas de
+            iluminación LED, sustratos y fertilizantes para acuarios plantados,
+            entendiendo que cada acuario es único y requiere soluciones
+            adecuadas según sus habitantes y condiciones del agua. Este sitio
+            web nace como un proyecto de práctica en desarrollo web, pero está
+            inspirado en una experiencia real dentro del hobby. Nuestro objetivo
+            es seguir aprendiendo, mejorando la plataforma y ofreciendo una
+            experiencia de compra simple y ordenada, enfocada en el bienestar de
+            peces y plantas acuáticas. Hoy continuamos creciendo, sumando
+            contenido y productos relacionados con la acuariofilia de agua
+            dulce, con la intención de crear una comunidad donde compartir
+            conocimiento, buenas prácticas y la pasión por los acuarios.
+          </p>
+        </div>
+
+        <section>
+          <div>
+            <h2>Video informativo de la semana</h2>
+            <iframe
+              width="700"
+              height="394"
+              src="https://www.youtube.com/embed/en4PV1hpP7A?start=68&end=615"
+              frameborder="0"
+              allowfullscreen
+            >
+              <!-- /embed/ necesario para que youtube no bloquee la -->
+            </iframe>
+          </div>
+        </section>
+      </section>
+
+      <section class="contactanos">
+        <h2>Contactanos</h2>
+        <form class="formularioContacto" action="/submit" method="post">
+          <div class="formularioContacto__campo">
+            <label for="email">Email</label>
+            <input type="email" name="emailIn" id="email" />
+          </div>
+
+          <div class="formularioContacto__campo">
+            <label for="nombre">Nombre</label>
+            <input
+              type="text"
+              name="nombreIn"
+              id="nombre"
+              pattern="[A-Za-zÁÉÍÓÚáéíóúÑñ\s]{2,}"
+            />
+          </div>
+
+          <div class="formularioContacto__campo">
+            <label for="apellido">Apellido</label>
+            <input
+              type="text"
+              name="apellidoIn"
+              id="apellido"
+              pattern="[A-Za-zÁÉÍÓÚáéíóúÑñ\s]{2,}"
+            />
+          </div>
+
+          <div class="formularioContacto__campo">
+            <label for="celular">Celular</label>
+            <input
+              type="tel"
+              name="celularIn"
+              id="celular"
+              placeholder="099123456"
+              maxlength="9"
+              minlength="9"
+            />
+          </div>
+
+          <div class="formularioContacto__campo">
+            <label for="mensaje">Mensaje</label>
+            <textarea name="mensajeIn" id="mensaje"></textarea>
+          </div>
+
+          <div class="formularioContacto__campo">
+            <label for="motivoContacto">Motivo de contacto</label>
+            <select name="motivoContacto" id="motivoContacto">
+              <option class="opciones">Consulta</option>
+              <option class="opciones">Compra</option>
+              <option class="opciones">Reclamo</option>
+              <option class="opciones">Otro</option>
+            </select>
+          </div>
+
+          <div class="formularioContacto__boton">
+            <button type="submit">Enviar</button>
+          </div>
+        </form>
+      </section>
+    </main>
+    <footer class="piePagina">
+      <a href="https://www.instagram.com/" target="_blank"
+        ><img src="./recursos/img/instagram-50.png" alt=""
+      /></a>
+      <a href="https://www.youtube.com/" target="_blank"
+        ><img src="./recursos/img/youtube-50.png" alt=""
+      /></a>
+      <a href="https://x.com/" target="_blank"
+        ><img src="./recursos/img/x-50.png" alt=""
+      /></a>
+    </footer>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
